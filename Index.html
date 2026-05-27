@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <link rel="icon" type="image/png" href="./logo.jpeg">
+
+  <title>
+    Gabriel Filho Instalações | Fechaduras Eletrônicas
+  </title>
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+  <!-- ========================================
+  HEADER
+  ========================================= -->
+
+  <header>
+
+    <div class="logo">
+      Gabriel Filho <span>Instalações</span>
+    </div>
+
+    <!-- MENU -->
+
+    <nav>
+
+      <a href="#inicio">Início</a>
+
+      <a href="#galeria">Galeria</a>
+
+      <a href="#contato">Contatos</a>
+
+      <!-- SOCIAL ICONS -->
+
+      <div class="social-icons">
+
+        <!-- WHATSAPP -->
+        <a href="https://wa.me/5511961784080" target="_blank">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <!-- INSTAGRAM -->
+        <a href="https://www.instagram.com/gabriel_filho26?" target="_blank">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <!-- FACEBOOK -->
+        <a href="https://www.facebook.com/share/18Yrvju9aK/?mibextid=wwXIfr" target="_blank">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <!-- GMAIL -->
+        <a href="mailto:gabriel.filho3465@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+
+      </div>
+
+    </nav>
+
+    <!-- MENU MOBILE -->
+
+    <div class="menu-toggle" id="menuToggle">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </div>
+
+  </header>
+
+  <!-- ========================================
+  HERO
+  ========================================= -->
+
+  <section class="hero" id="inicio">
+
+    <div class="hero-text">
+
+      <h1>
+        Segurança Inteligente para o seu
+        <span>Ambiente</span>
+      </h1>
+
+      <p>
+        Fechaduras eletrônicas modernas com tecnologia de ponta,
+        design sofisticado e máxima proteção para residências,
+        empresas e condomínios.
+      </p>
+
+      <!-- BOTÃO WHATSAPP -->
+
+      <a 
+        href="https://wa.me/5511961784080?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento."
+        target="_blank"
+      >
+
+        <button class="btn">
+          Solicitar Orçamento
+        </button>
+
+      </a>
+
+    </div>
+
+    <!-- HERO IMAGE -->
+<div class="hero-image">
+
+  <div class="circle">
+
+    <div class="lock-icon">
+      <img 
+        src="./logo.jpeg" 
+        alt="Gabriel Filho Instalações"
+      >
+    </div>
+
+  </div>
+
+</div>
+
+  </section>
+
+  <!-- ========================================
+  FEATURES
+  ========================================= -->
+
+  <section class="features">
+
+    <h2 class="section-title">
+      Nossos Diferenciais
+    </h2>
+
+    <div class="cards">
+
+      <!-- CARD 1 -->
+
+      <div class="card">
+
+        <div class="icon">📱</div>
+
+        <h3>Acesso via App</h3>
+
+        <p>
+          Controle sua fechadura diretamente pelo celular com total praticidade.
+        </p>
+
+      </div>
+
+      <!-- CARD 2 -->
+
+      <div class="card">
+
+        <div class="icon">🛡️</div>
+
+        <h3>Alta Segurança</h3>
+
+        <p>
+          Tecnologia avançada de proteção contra invasões e acessos indevidos.
+        </p>
+
+      </div>
+
+      <!-- CARD 3 -->
+
+      <div class="card">
+
+        <div class="icon">⚡</div>
+
+        <h3>Instalação Rápida</h3>
+
+        <p>
+          Equipe especializada para instalação eficiente e suporte completo.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+ <!-- ========================================
+GALERIA
+======================================== -->
+
+<section class="gallery-section" id="galeria">
+
+  <h2 class="gallery-title">
+    Galeria
+  </h2>
+
+  <!-- ========================================
+  CARROSSEL 1
+  ========================================= -->
+
+  <div class="gallery-wrapper">
+
+    <!-- BOTÃO ESQUERDA -->
+
+    <button 
+  class="gallery-btn left"
+  onclick="scrollGallery('gallery1', -1)"
+>
+  ❮
+</button>
+
+    <!-- CONTAINER -->
+
+    <div class="gallery-container" id="gallery1">
+
+      <div class="gallery-card">
+        <img src="./imagens/trabalho1.jpg">
+      </div>
+
+      <div class="gallery-card">
+        <img src="./imagens/trabalho2.jpg">
+      </div>
+
+      <div class="gallery-card">
+
+        <video autoplay muted loop>
+
+          <source 
+            src="./videos/video1.mp4"
+            type="video/mp4"
+          >
+
+        </video>
+
+      </div>
+
+      <div class="gallery-card">
+        <img src="./imagens/trabalho3.gif">
+      </div>
+
+      <div class="gallery-card">
+        <img src="./imagens/trabalho4.jpg">
+      </div>
+
+    </div>
+
+    <!-- BOTÃO DIREITA -->
+
+   <button 
+  class="gallery-btn right"
+  onclick="scrollGallery('gallery1', 1)"
+>
+  ❯
+</button>
+
+  </div>
+
+  <!-- ========================================
+  CARROSSEL 2
+  ========================================= -->
+
+  <div class="gallery-wrapper second-gallery">
+
+    <!-- BOTÃO ESQUERDA -->
+
+   <button 
+  class="gallery-btn left"
+  onclick="scrollGallery('gallery2', -1)"
+>
+  ❮
+</button>
+
+    <!-- CONTAINER -->
+
+    <div class="gallery-container" id="gallery2">
+
+      <div class="gallery-card">
+        <img src="./imagens/trabalho5.jpg">
+      </div>
+
+      <div class="gallery-card">
+        <img src="./imagens/trabalho6.jpg">
+      </div>
+
+      <div class="gallery-card">
+        <img src="./imagens/trabalho7.jpg">
+      </div>
+
+      <div class="gallery-card">
+
+        <video autoplay muted loop>
+
+          <source 
+            src="./videos/video2.mp4"
+            type="video/mp4"
+          >
+
+        </video>
+
+      </div>
+
+      <div class="gallery-card">
+        <img src="./imagens/trabalho8.jpg">
+      </div>
+
+    </div>
+
+    <!-- BOTÃO DIREITA -->
+
+   <button 
+  class="gallery-btn right"
+  onclick="scrollGallery('gallery2', 1)"
+>
+  ❯
+</button>
+
+  </div>
+
+  <!-- ========================================
+CARROSSEL 3
+======================================== -->
+
+<div class="gallery-wrapper third-gallery">
+
+  <!-- BOTÃO ESQUERDA -->
+
+  <button 
+    class="gallery-btn left"
+    onclick="scrollGallery('gallery3', -1)"
+  >
+    ❮
+  </button>
+
+  <!-- CONTAINER -->
+
+  <div class="gallery-container" id="gallery3">
+
+    <div class="gallery-card">
+      <img src="./imagens/trabalho9.jpg">
+    </div>
+
+    <div class="gallery-card">
+      <img src="./imagens/trabalho10.jpg">
+    </div>
+
+    <div class="gallery-card">
+
+      <video autoplay muted loop>
+
+        <source 
+          src="./videos/video3.mp4"
+          type="video/mp4"
+        >
+
+      </video>
+
+    </div>
+
+    <div class="gallery-card">
+      <img src="./imagens/trabalho11.jpg">
+    </div>
+
+    <div class="gallery-card">
+      <img src="./imagens/trabalho12.jpg">
+    </div>
+
+  </div>
+
+  <!-- BOTÃO DIREITA -->
+
+  <button 
+    class="gallery-btn right"
+    onclick="scrollGallery('gallery3', 1)"
+  >
+    ❯
+  </button>
+
+</div>
+
+</section>
+
+  </section>
+
+  <!-- ========================================
+  FOOTER
+  ========================================= -->
+
+  <footer id="contato">
+
+    <h3>
+      Gabriel Filho Instalações
+    </h3>
+
+    <p>
+      Especialistas em instalação de fechaduras eletrônicas,
+      automação e segurança residencial.
+    </p>
+
+    <!-- SOCIAL FOOTER -->
+
+    <div class="footer-icons">
+
+      <!-- WHATSAPP -->
+      <a href="https://wa.me/5511961784080" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <!-- INSTAGRAM -->
+      <a href="https://www.instagram.com/gabriel_filho26?" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+      <!-- FACEBOOK -->
+      <a href="https://www.facebook.com/share/18Yrvju9aK/?mibextid=wwXIfr" target="_blank">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+
+      <!-- EMAIL -->
+      <a href="mailto:gabriel.filho3465@gmail.com">
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+
+    </div>
+
+    <!-- LOCALIZAÇÃO -->
+
+    <p>
+      📍 São Paulo - SP
+    </p>
+
+    <!-- COPYRIGHT -->
+
+    <p class="copy">
+      © 2026 Gabriel Filho Instalações • Todos os direitos reservados • Desenvolvido por Leeh Rodrigues
+    </p>
+
+  </footer>
+
+  <!-- ========================================
+  WHATSAPP FLOAT
+  ========================================= -->
+
+  <a 
+    href="https://wa.me/5511961784080"
+    class="whatsapp-float"
+    target="_blank"
+  >
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+  </a>
+
+  <!-- ========================================
+  SCRIPT
+  ========================================= -->
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
